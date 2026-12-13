@@ -1,0 +1,3 @@
+import type { NextApiRequest,NextApiResponse } from "next";
+import {configured,db} from "../../../lib/supabase";
+export default async function handler(req:NextApiRequest,res:NextApiResponse){if(req.method!=="GET")return res.status(405).end();if(!configured())return res.status(503).json({detail:"Catalog is not configured."});const type=String(req.query.type||"");const table=type==="categories"?"categories":type==="locations"?"locations":null;if(!table)return res.status(404).json({detail:"Catalog not found."});try{const select=table==="categories"?"id,name,slug":"id,name,city,locality";return res.status(200).json(await db<any[]>(table,`?select=${select}&is_active=eq.true&order=name.asc`))}catch{return res.status(503).json({detail:"Catalog is temporarily unavailable."})}}

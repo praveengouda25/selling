@@ -1,0 +1,6 @@
+import Link from "next/link";
+import { MdArrowForward } from "react-icons/md";
+export default function Services() {
+  const services=[["Property Buying","Discover suitable residential, commercial, and land properties in Mysuru."],["Property Selling","Present and list properties for potential buyers through V9 Properties."],["Documentation","Assist with property-related documentation and document coordination."],["Consultation","Understand property options and make informed decisions."],["Property Assistance","Support customers throughout the property search and transaction journey."],["Legal Guidance","Facilitate access to qualified legal professionals for property verification."]];
+  return <><section className="page-hero"><p className="eyebrow">OUR SERVICES</p><h1>Real Estate Assistance in Mysuru</h1><p>Clear support at every stage of your property journey.</p></section><section className="section"><div className="services-grid" style={{color:"var(--charcoal)"}}>{services.map(([name,text])=> <article key={name} style={{borderColor:"#e7e1d5"}}><h3>{name}</h3><p style={{color:"var(--muted)"}}>{text}</p><Link href="/contact" style={{color:"var(--gold)"}}>Contact Us <MdArrowForward /></Link></article>)}</div></section></>;
+}

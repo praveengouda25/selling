@@ -1,0 +1,1 @@
+export default function AdminInsights(){return <><section className="page-hero"><h1>Insights Management</h1></section><section className="section"><div className="form-panel"><p>Publish, edit, or remove blog articles through the protected content API.</p></div></section></>}

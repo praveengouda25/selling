@@ -1,0 +1,1 @@
+export default function AdminServices(){return <><section className="page-hero"><h1>Service Management</h1></section><section className="section"><div className="form-panel"><p>Manage the V9 Properties service catalogue through the production content API.</p></div></section></>}

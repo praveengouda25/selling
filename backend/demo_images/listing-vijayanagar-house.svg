@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#b9d1da"/><stop offset="1" stop-color="#f2e9d7"/></linearGradient>
+    <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#9fc3c4"/><stop offset="1" stop-color="#466b70"/></linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#sky)"/>
+  <circle cx="1010" cy="148" r="54" fill="#f2c774"/>
+  <path d="M0 542h1200v258H0z" fill="#738468"/>
+  <path d="M205 370h360v310H205z" fill="#f2eee3" stroke="#c1b59e" stroke-width="8"/>
+  <path d="M565 293h394v387H565z" fill="#d7d0c0" stroke="#a99e8c" stroke-width="8"/>
+  <path d="M165 367h443v36H165zm367-78h458v37H532z" fill="#373f3d"/>
+  <path d="M235 438h120v110H235zm176 0h120v110H411zm239-75h126v139H650zm172 0h126v139H822z" fill="url(#glass)" stroke="#f5f0e5" stroke-width="10"/>
+  <path d="M577 604h361" stroke="#968b78" stroke-width="10"/>
+  <path d="M419 680V578q0-57 60-57t60 57v102" fill="#635847"/>
+  <path d="M0 712q220-74 400 0t400 0 400 0v88H0z" fill="#4b604b"/>
+  <path d="M100 560q80-97 160 0v132H100zm930-10q94-111 188 0v149h-188z" fill="#4f6e50"/>
+  <path d="M136 550h18v145h-18zm1008-7h18v154h-18z" fill="#70573f"/>
+</svg>
