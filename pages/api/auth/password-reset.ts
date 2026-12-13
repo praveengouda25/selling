@@ -11,7 +11,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
   const site = process.env.NEXT_PUBLIC_SITE_URL;
   if (!site) return res.status(503).json({ detail: "Password recovery is not configured." });
   try {
-    const response = await fetch(`${process.env.NEXT_PUBLIC_SUPABASE_URL}/auth/v1/recover?redirect_to=${encodeURIComponent(`${site}/login?recovery=1`)}`, { method: "POST", headers: { apikey: process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!, "Content-Type": "application/json" }, body: JSON.stringify({ email }) });
+    const response = await fetch(`${process.env.NEXT_PUBLIC_SUPABASE_URL}/auth/v1/recover?redirect_to=${encodeURIComponent(`${site}/login?recovery=1`)}`, { method: "POST", headers: { apikey: process.env.SUPABASE_ANON_KEY!, "Content-Type": "application/json" }, body: JSON.stringify({ email }) });
     if (!response.ok) return res.status(503).json({ detail: "Unable to request a reset email right now." });
     return res.status(200).json({ sent: true });
   } catch { return res.status(503).json({ detail: "Unable to request a reset email right now." }); }
