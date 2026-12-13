@@ -11,7 +11,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
   }
   try {
     const response = await fetch(`${process.env.NEXT_PUBLIC_SUPABASE_URL}/auth/v1/signup`, {
-      method: "POST", headers: { apikey: process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!, "Content-Type": "application/json" },
+      method: "POST", headers: { apikey: process.env.SUPABASE_ANON_KEY!, "Content-Type": "application/json" },
       body: JSON.stringify({ email: email.trim().toLowerCase(), password, data: { full_name: full_name.trim() } }),
     });
     const result = await response.json();
