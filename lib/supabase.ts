@@ -4,7 +4,7 @@ import type { PropertyImageRow, PropertyRow } from "./database.types";
 
 const baseUrl = () => process.env.NEXT_PUBLIC_SUPABASE_URL?.replace(/\/$/, "");
 const serviceKey = () => process.env.SUPABASE_SERVICE_ROLE_KEY;
-const anonKey = () => process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+const anonKey = () => process.env.SUPABASE_ANON_KEY;
 
 export function configured() {
   return Boolean(baseUrl() && serviceKey() && anonKey());
