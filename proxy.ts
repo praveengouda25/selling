@@ -11,7 +11,7 @@ export async function proxy(request: NextRequest) {
   if (!token) return NextResponse.redirect(new URL(loginPath, request.url));
   try {
     const base = process.env.NEXT_PUBLIC_SUPABASE_URL;
-    const key = process.process.env.SUPABASE_ANON_KEY;
+    const key = process.env.SUPABASE_ANON_KEY;
     if (!base || !key) return NextResponse.redirect(new URL(loginPath, request.url));
     let authResponse = await fetch(`${base}/auth/v1/user`, { headers: { apikey: key, Authorization: `Bearer ${token}` }, cache: "no-store" });
     if (!authResponse.ok && request.cookies.get("v9_refresh")?.value) {
